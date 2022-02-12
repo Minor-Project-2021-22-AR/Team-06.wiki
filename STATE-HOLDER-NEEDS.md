@@ -1,14 +1,24 @@
 ## STAKEHOLDER NEEDS <br />
-1. indicate when it is on and off
-1. ground clearance 
-1. water proof
-1. good payload capacity 
-1. good battery capacity
-1. is modular
-1. aesthetically pleasing
-1. display 
-1. simple
-1. easy to operate 
-1. good terrain capability
+1. Should indicate when it is on and off
+1. Should indicate when the battery charge is low and full
+1. should have good ground clearance 
+1. should have water proof
+1. should have  good payload capacity 
+1. product should be  modular
+1. should be aesthetically pleasing
+1. Product should be durable and have a good life.
+1. product should be simple
+1. should be easy to operate 
+1. should be good terrain capability
+1. Should be easily usable by teachers to teach
+1. should be easy to use while operating 
+1. should be able to understand the different component 
+1. should be easy to program and understand it 
+1.should be user friendly 
+1.product material should be easily available 
+1. product should be made up with good material and light weight 
+
+
+
 
  
