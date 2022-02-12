@@ -1,6 +1,6 @@
 ## STAKEHOLDER NEEDS <br />
 1. Should indicate when it is on and off
-1. Should indicate when the battery charge is low and full
+1. Should indicate when the battery charge is 0% and 100%
 1. should have good ground clearance 
 1. should have water proof
 1. should have  good payload capacity 
