@@ -1,4 +1,4 @@
-## STATE HOLDER NEEDS <br />
+## STAKEHOLDER NEEDS <br />
 1. indicate when it is on and off
 1. ground clearance 
 1. water proof
