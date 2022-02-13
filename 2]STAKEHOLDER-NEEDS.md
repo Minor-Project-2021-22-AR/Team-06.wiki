@@ -9,6 +9,7 @@
 1. Product should be durable and have a good life.
 1. product should be simple
 1. should be easy to operate 
+1. should have emergency switch 
 1. should be good terrain capability
 1. Should be easily usable by teachers to teach
 1. should be easy to use while operating 
@@ -16,7 +17,7 @@
 1. should be easy to program and understand it 
 1.should be user friendly 
 1.product material should be easily available 
-1. product should be made up with good material and light weight 
+1. product should be made up with good material and light weight  
 
 
 
