@@ -1,6 +1,7 @@
 ## STAKEHOLDER NEEDS <br />
 1. Should indicate when it is on and off
 1. Should indicate when the battery charge is 0% and 100%
+1. The battery should last at least for 2 years
 1. should have good ground clearance 
 1. should have water proof
 1. should have  good payload capacity 
@@ -15,10 +16,17 @@
 1. should be easy to use while operating 
 1. should be able to understand the different component 
 1. should be easy to program and understand it 
-1.should be user friendly 
-1.product material should be easily available 
-1. product should be made up with good material and light weight  
+1. should be user friendly 
+1. product material should be easily available 
+1. product should be made up with good material and light weight 
+1. Should carry a small payload
+1. Should move at least 2 m 
+1. Once charged should run continuously for at least 60 min
+1. stably carrying the load.
+1. Load should be stable on the robot.
 
+
+   
 
 
 
