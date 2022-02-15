@@ -4,7 +4,7 @@
 1. The battery should last at least for 2 years
 1. should have good ground clearance 
 1. should have water proof
-1. should have  good payload capacity 
+1. Should carry a small payload  
 1. product should be  modular
 1. should be aesthetically pleasing
 1. Product should be durable and have a good life.
@@ -19,7 +19,6 @@
 1. should be user friendly 
 1. product material should be easily available 
 1. product should be made up with good material and light weight 
-1. Should carry a small payload
 1. Should move at least 2 m 
 1. Once charged should run continuously for at least 60 min
 1. stably carrying the load.
