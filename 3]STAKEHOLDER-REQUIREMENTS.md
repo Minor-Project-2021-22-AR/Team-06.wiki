@@ -2,16 +2,25 @@
 |REQUIREMENTS|
 |------------|
 |indication|
-|good battery life|
-|less maintenance|
-|safe to use|
-|user friendly |
-|water resistant|
-|display system |
-stably carrying
+good battery life
+water proof
 modular
-easy operate 
-easy to rest
-emergency stop switch
+aesthetically pleasing
+durable
+simple/compact 
+moderate duty cycle
+automatic
+easy to build 
+easy to operate 
+emergency switch
+terrain capability
+easy operating 
+easy to program
+easily available
+user friendly
 good stable
-easily programmable
+effectively
+low maintenance
+attractive
+smart
+
