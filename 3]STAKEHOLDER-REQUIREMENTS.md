@@ -1,26 +1,26 @@
 # STAKEHOLDER REQUIREMENTS
-|REQUIREMENTS|
-|------------|
-|indication|
-good battery life
-water proof
-modular
+|REQUIREMENTS|CATEGORY|
+|------------|--------|
+|indication|operation|
+good battery life|operation|
+water proof|safety|
+modular|geometry|
 aesthetically pleasing
-durable
-simple/compact 
-moderate duty cycle
-automatic
-easy to build 
-easy to operate 
-emergency switch
-terrain capability
-easy operating 
-easy to program
-easily available
-user friendly
-good stable
-effectively
-low maintenance
-attractive
-smart
+durable|safety|
+simple/compact|geometry| 
+moderate duty cycle|operation|
+automatic|operation|
+easy to build|geometry|
+easy to operate|operation| 
+emergency switch|safety|
+terrain capability|operation|
+easy operating|operation| 
+easy to program|operation|
+easily available|operation|
+user friendly|safety|
+good stable|safety|
+effectively|geometry|
+low maintenance|cost|
+attractive|geometry|
+smart|operation|
 
