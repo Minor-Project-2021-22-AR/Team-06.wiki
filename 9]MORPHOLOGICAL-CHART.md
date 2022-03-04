@@ -1,8 +1,14 @@
 |MORPHOLOGICAL CHART|
 
+![m1](https://user-images.githubusercontent.com/97654182/156790551-5958388a-0159-4258-b426-bed3c5721daf.png)
 
 
-![m1](https://user-images.githubusercontent.com/97654182/156788267-4456bbdf-1907-435e-99dd-df6c0afe7591.png)
-![m2](https://user-images.githubusercontent.com/97654182/156788284-dd3357c7-6414-42c0-bfa8-722391cda374.png)
-![m3](https://user-images.githubusercontent.com/97654182/156788298-f02b46cc-3094-4aa3-af1e-aee9d4588521.png)
+
+![m2](https://user-images.githubusercontent.com/97654182/156791060-4f20cc39-74f6-4f57-af74-24e72d6d2f4d.png)
+
+
+
+![m3](https://user-images.githubusercontent.com/97654182/156791078-c45dc192-c32c-4f42-a680-fd809f50eb22.png)
+
+
 
