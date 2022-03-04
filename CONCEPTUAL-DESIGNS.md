@@ -1,5 +1,0 @@
-|CONCEPTUAL DESIGNS|
-
-
-
-
