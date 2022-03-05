@@ -6,10 +6,12 @@
 1. should not drop down the load
 1. should have water proof
 1. Should carry a small payload  
+1. it should easily carry 0.5 kg of weight
 1. product should be  modular
 1. should be aesthetically pleasing
 1. Product should be durable and have a good life.
 1. product should be simple/compact
+1. should be easy to learn and control
 1. should not be bulk
 1. should have moderate duty cycle
 1. should have an automatic mode of operation
@@ -31,6 +33,8 @@
 1. should perform function effectively
 1. should have a low cost of maintenance
 1. should be attractive and smart
+1. should be able to stop at obstacles
+
 
    
 
