@@ -1,19 +1,10 @@
 |CONCEPT GENERATION|
 
 
-concept1
-![c1](https://user-images.githubusercontent.com/97654182/156788929-858dbb7d-1f4a-445e-b798-e98bd6815772.jpg)
+![IMG_20220319_011750](https://user-images.githubusercontent.com/97654182/159074224-34b37b00-9125-4c44-9825-06c8daa1cf9b.jpg)
 
 
-concept2
-![c2](https://user-images.githubusercontent.com/97654182/156789044-6f51027c-33cf-443f-8d94-af8689db279b.jpg)
-
-concept3
-![c3](https://user-images.githubusercontent.com/97654182/156789184-7de28b5d-ea99-4ea8-8671-4c6c47ccb905.jpg)
-
-concept4
-![c4](https://user-images.githubusercontent.com/97654182/156789231-c442d7ea-f687-4d62-b081-19bf9a54d228.jpg)
-
-
-
+![IMG_20220319_011810](https://user-images.githubusercontent.com/97654182/159074237-85c5ee35-97b8-42ef-ac51-9b3b798d090b.jpg)
+![IMG_20220319_011817](https://user-images.githubusercontent.com/97654182/159074258-d19a3fb9-962e-4824-8d0c-c71ef0db3180.jpg)
+![IMG_20220319_011829](https://user-images.githubusercontent.com/97654182/159074278-ea8a7d1b-408d-4faf-9910-3ceabe674739.jpg)
 
